@@ -13,12 +13,16 @@ AIを組み込んだWebアプリやLINE Botを開発し、公開・運用まで�
 - **技術**: TypeScript, Hono, Cloudflare Workers / KV, LINE Messaging API, LIFF, Gemini API, Stripe, Vitest
 - **リンク**: [LINEで友だち追加](https://line.me/R/ti/p/@546wtszb)（コードは非公開）
 
+---
+
 #### Tsumiki ── 共有メモボード
 
 会議や調べもので、メモをまとめる担当者の負担を軽減します。参加者がメモを書くだけで、Geminiが共有ボードに内容を書き足します。ボードの各項目から元のメモを参照できます。
 
 - **技術**: TypeScript, Next.js 16 (App Router), Cloudflare Workers (OpenNext), D1, Gemini API, Tailwind CSS v4, Google OAuth
 - **リンク**: [サイト](https://tsumiki.t-saru-23.workers.dev/lp)（コードは非公開）
+
+---
 
 #### フィジカルAIハッカソン作品 ── 4人チーム・Best Tech賞／審査員賞
 
@@ -28,6 +32,8 @@ AIを組み込んだWebアプリやLINE Botを開発し、公開・運用まで�
 - **技術**: Python, OpenCV, unitree_sdk2py, Cyclone DDS, Gemini API, FastAPI, Streamlit
 - **リンク**: [GitHub](https://github.com/daring-board/humanoid_hackathon_env)（担当分のPR: [#1](https://github.com/daring-board/humanoid_hackathon_env/pull/1) / [#5](https://github.com/daring-board/humanoid_hackathon_env/pull/5) / [#6](https://github.com/daring-board/humanoid_hackathon_env/pull/6)）
 
+---
+
 #### ヘヤカルテ ── ハッカソン作品・3人チーム
 
 初めて一人暮らしをする学生の部屋探しを支援します。スーパーや病院までの道のり・災害や防犯のリスク・毎月の費用を1枚の「カルテ」に集約します。
@@ -35,12 +41,16 @@ AIを組み込んだWebアプリやLINE Botを開発し、公開・運用まで�
 - **技術**: Next.js 16, React 19, TypeScript, Leaflet, three.js, PostgreSQL, Claude API, Vercel
 - **リンク**: [サイト](https://heyakarte.vercel.app) / [GitHub](https://github.com/260926-origin-ai-hackathon/j-team)
 
+---
+
 #### desk-buddy ── Windows常駐のマスコット
 
 作業中、行き詰まっていることや同じ画面に長くいること、Claude Code の確認待ちに気づかないままになるのを減らします。タスクバーの上のドット絵のマスコットが控えめに声をかけ、作業時間の内訳も見せます。データはPCの外に送りません。インストーラーで配布しています。
 
 - **技術**: Python, pytest
 - **リンク**: [GitHub](https://github.com/tsaru23/desk-buddy)
+
+---
 
 #### インターン先の社内ポータル
 
