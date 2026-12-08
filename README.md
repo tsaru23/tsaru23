@@ -8,12 +8,12 @@ AIを組み込んだWebアプリやLINE Botを開発し、公開・運用まで�
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=tsaru23&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&custom_title=GitHub%20Stats&theme=github_dark">
-  <img alt="GitHub Stats" src="https://github-readme-stats-fast.vercel.app/api?username=tsaru23&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&custom_title=GitHub%20Stats" height="165">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg">
+  <img alt="GitHub Stats" src="./profile/stats.svg" height="165">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=tsaru23&layout=compact&hide_border=true&langs_count=6&theme=github_dark">
-  <img alt="よく使う言語" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=tsaru23&layout=compact&hide_border=true&langs_count=6" height="165">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg">
+  <img alt="よく使う言語" src="./profile/top-langs.svg" height="165">
 </picture>
 </p>
 
