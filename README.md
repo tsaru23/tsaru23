@@ -4,6 +4,24 @@ AIを組み込んだWebアプリやLINE Botを開発し、公開・運用まで�
 
 ポートフォリオ: https://t-saru-23.pages.dev/
 
+### GitHubの活動
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=tsaru23&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&custom_title=GitHub%20Stats&theme=github_dark">
+  <img alt="GitHub Stats" src="https://github-readme-stats-fast.vercel.app/api?username=tsaru23&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&custom_title=GitHub%20Stats" height="165">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=tsaru23&layout=compact&hide_border=true&langs_count=6&theme=github_dark">
+  <img alt="よく使う言語" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=tsaru23&layout=compact&hide_border=true&langs_count=6" height="165">
+</picture>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=tsaru23&hide_border=true&theme=github-dark-blue">
+  <img alt="連続コントリビューション" src="https://streak-stats.demolab.com?user=tsaru23&hide_border=true" height="165">
+</picture>
+
 ### 主な制作物
 
 #### Hanashi AI ── LINEグループ用AIアシスタント
