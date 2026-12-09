@@ -24,7 +24,7 @@ AIを組み込んだWebアプリやLINE Botを開発し、公開・運用まで�
 
 ### 主な制作物
 
-#### <img src="./icons/hanashi-ai.png" width="32" height="32" alt="" align="center"> Hanashi AI ── LINEグループ用AIアシスタント
+#### <img src="./icons/hanashi-ai.png" width="32" height="32" alt="" align="absmiddle"> Hanashi AI ── LINEグループ用AIアシスタント
 
 グループの過去の会話をさかのぼって確認する手間を減らします。メンションすると直近の議論を要約し、メンバーの都合をもとに候補日を提示します。研究室や家族のグループで利用しています。
 
@@ -33,7 +33,7 @@ AIを組み込んだWebアプリやLINE Botを開発し、公開・運用まで�
 
 ---
 
-#### <img src="./icons/tsumiki.png" width="32" height="32" alt="" align="center"> Tsumiki ── 共有メモボード
+#### <img src="./icons/tsumiki.png" width="32" height="32" alt="" align="absmiddle"> Tsumiki ── 共有メモボード
 
 会議や調べもので、メモをまとめる担当者の負担を軽減します。参加者がメモを書くだけで、Geminiが共有ボードに内容を書き足します。ボードの各項目から元のメモを参照できます。
 
@@ -51,7 +51,7 @@ AIを組み込んだWebアプリやLINE Botを開発し、公開・運用まで�
 
 ---
 
-#### <img src="./icons/pick-r1.png" width="32" height="32" alt="" align="center"> Pick R1! ── フィジカルAIハッカソン作品・4人チーム・Best Tech賞／審査員賞
+#### <img src="./icons/pick-r1.png" width="32" height="32" alt="" align="absmiddle"> Pick R1! ── フィジカルAIハッカソン作品・4人チーム・Best Tech賞／審査員賞
 
 物流倉庫のピッキング作業で、作業者の負担を減らし、箱の取り違えを防ぎます。人型ロボット（Unitree R1）が箱のQRコードを読み取り、運搬先の区画を判断して両腕で箱を持ち上げます。作業状況はダッシュボードで見られます。
 
@@ -61,7 +61,7 @@ AIを組み込んだWebアプリやLINE Botを開発し、公開・運用まで�
 
 ---
 
-#### <img src="./icons/heyakarte.png" width="32" height="32" alt="" align="center"> ヘヤカルテ ── ハッカソン作品・3人チーム
+#### <img src="./icons/heyakarte.png" width="32" height="32" alt="" align="absmiddle"> ヘヤカルテ ── ハッカソン作品・3人チーム
 
 初めて一人暮らしをする学生の部屋探しを支援します。スーパーや病院までの道のり・災害や防犯のリスク・毎月の費用を1枚の「カルテ」に集約します。
 
@@ -70,7 +70,7 @@ AIを組み込んだWebアプリやLINE Botを開発し、公開・運用まで�
 
 ---
 
-#### <img src="./icons/desk-buddy.png" width="32" height="32" alt="" align="center"> desk-buddy ── Windows常駐のマスコット
+#### <img src="./icons/desk-buddy.png" width="32" height="32" alt="" align="absmiddle"> desk-buddy ── Windows常駐のマスコット
 
 作業中、行き詰まっていることや同じ画面に長くいること、Claude Code の確認待ちに気づかないままになるのを減らします。タスクバーの上のドット絵のマスコットが控えめに声をかけ、作業時間の内訳も見せます。データはPCの外に送りません。インストーラーで配布しています。
 
@@ -81,11 +81,11 @@ AIを組み込んだWebアプリやLINE Botを開発し、公開・運用まで�
 
 | 名前 | 内容 | 技術 |
 |---|---|---|
-| <img src="./icons/takibi.png" width="20" height="20" alt="" align="center"> [takibi](https://github.com/tsaru23/takibi) | 作業中に流す焚き火と季節の環境音を楽しめるブラウザアプリ（[デモ](https://tsaru23.github.io/takibi/)） | JavaScript, three.js, Web Audio API, GitHub Pages |
+| <img src="./icons/takibi.png" width="20" height="20" alt="" align="absmiddle"> [takibi](https://github.com/tsaru23/takibi) | 作業中に流す焚き火と季節の環境音を楽しめるブラウザアプリ（[デモ](https://tsaru23.github.io/takibi/)） | JavaScript, three.js, Web Audio API, GitHub Pages |
 | [Gmail-Job-Hunting-Sorter](https://github.com/tsaru23/Gmail-Job-Hunting-Sorter) | 就活メールの締切をGeminiが読み取り、締切までの残り日数が分かるラベルを付けてカレンダーにも登録する。友人にも配布し、シートをコピーするだけで導入できる形に作り直した | Google Apps Script, Gemini API |
 | [blueprint-components](https://github.com/tsaru23/blueprint-components) | shadcn CLIで導入できるReactコンポーネント集 | React, TypeScript, Tailwind CSS |
-| <img src="./icons/claude-code-skills.svg" width="20" height="20" alt="" align="center"> [claude-code-skills](https://github.com/tsaru23/claude-code-skills) | Claude Code用の自作スキル集 | Python |
-| <img src="./icons/hn-news.svg" width="20" height="20" alt="" align="center"> [From-Hacker-News-to-Discord-with-Gemini](https://github.com/tsaru23/From-Hacker-News-to-Discord-with-Gemini) | 技術ニュースをGeminiで要約・翻訳し、Discordに毎日配信する | Python, Gemini API |
+| <img src="./icons/claude-code-skills.svg" width="20" height="20" alt="" align="absmiddle"> [claude-code-skills](https://github.com/tsaru23/claude-code-skills) | Claude Code用の自作スキル集 | Python |
+| <img src="./icons/hn-news.svg" width="20" height="20" alt="" align="absmiddle"> [From-Hacker-News-to-Discord-with-Gemini](https://github.com/tsaru23/From-Hacker-News-to-Discord-with-Gemini) | 技術ニュースをGeminiで要約・翻訳し、Discordに毎日配信する | Python, Gemini API |
 | [Sync-from-Google-Classroom-to-Google-Drive](https://github.com/tsaru23/Sync-from-Google-Classroom-to-Google-Drive) | 講義資料を講義ごとのフォルダに自動保存し、未提出課題を期限前にメールで通知する | Google Apps Script |
 | [Gmail-Auto-Read](https://github.com/tsaru23/Gmail-Auto-Read) | 流し読みでよいメールを、設定した条件に基づいて自動で既読にする | Google Apps Script |
 | [ポートフォリオ](https://t-saru-23.pages.dev/) | three.jsで制作した3Dポートフォリオサイト | three.js, Cloudflare Pages, D1 |
