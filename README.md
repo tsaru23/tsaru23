@@ -92,11 +92,45 @@ AIを組み込んだWebアプリやLINE Botを開発し、公開・運用まで�
 
 ### 使う技術
 
-- 言語: <img src="https://skillicons.dev/icons?i=ts,js,py" height="28" alt="" align="center"> TypeScript, JavaScript, Python
-- フレームワーク・ライブラリ: <img src="https://skillicons.dev/icons?i=nextjs,react,threejs" height="28" alt="" align="center"> Next.js, React, Hono, three.js, Leaflet, Web Audio API
-- 基盤: <img src="https://skillicons.dev/icons?i=cloudflare,workers,vercel,postgres" height="28" alt="" align="center"> Cloudflare Workers / Pages / D1 / KV, Vercel, PostgreSQL, GitHub Pages
-- 外部API・サービス: Gemini API, Claude API, LINE Messaging API, LIFF, Stripe, Google Workspace API
-- テスト: <img src="https://skillicons.dev/icons?i=vitest" height="28" alt="" align="center"> Vitest, pytest
+<table>
+<tr><th align="left" colspan="6">言語</th></tr>
+<tr>
+<td align="center" width="96"><img src="./icons/tech/typescript.svg" width="36" height="36" alt=""><br><sub>TypeScript</sub></td>
+<td align="center" width="96"><img src="./icons/tech/javascript.svg" width="36" height="36" alt=""><br><sub>JavaScript</sub></td>
+<td align="center" width="96"><img src="./icons/tech/python.svg" width="36" height="36" alt=""><br><sub>Python</sub></td>
+</tr>
+<tr><th align="left" colspan="6">ライブラリ</th></tr>
+<tr>
+<td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tech/nextdotjs.svg"><img src="./icons/tech/nextdotjs-light.svg" width="36" height="36" alt=""></picture><br><sub>Next.js</sub></td>
+<td align="center" width="96"><img src="./icons/tech/react.svg" width="36" height="36" alt=""><br><sub>React</sub></td>
+<td align="center" width="96"><img src="./icons/tech/hono.svg" width="36" height="36" alt=""><br><sub>Hono</sub></td>
+<td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tech/threedotjs.svg"><img src="./icons/tech/threedotjs-light.svg" width="36" height="36" alt=""></picture><br><sub>three.js</sub></td>
+<td align="center" width="96"><img src="./icons/tech/leaflet.svg" width="36" height="36" alt=""><br><sub>Leaflet</sub></td>
+<td align="center" width="96"><img src="./icons/tech/webaudio.svg" width="36" height="36" alt=""><br><sub>Web Audio API</sub></td>
+</tr>
+<tr><th align="left" colspan="6">基盤</th></tr>
+<tr>
+<td align="center" width="96"><img src="./icons/tech/cloudflareworkers.svg" width="36" height="36" alt=""><br><sub>Cloudflare Workers</sub></td>
+<td align="center" width="96"><img src="./icons/tech/cloudflarepages.svg" width="36" height="36" alt=""><br><sub>Cloudflare Pages</sub></td>
+<td align="center" width="96"><img src="./icons/tech/cloudflare.svg" width="36" height="36" alt=""><br><sub>D1 / KV</sub></td>
+<td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tech/vercel.svg"><img src="./icons/tech/vercel-light.svg" width="36" height="36" alt=""></picture><br><sub>Vercel</sub></td>
+<td align="center" width="96"><img src="./icons/tech/postgresql.svg" width="36" height="36" alt=""><br><sub>PostgreSQL</sub></td>
+<td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tech/githubpages.svg"><img src="./icons/tech/githubpages-light.svg" width="36" height="36" alt=""></picture><br><sub>GitHub Pages</sub></td>
+</tr>
+<tr><th align="left" colspan="6">外部API</th></tr>
+<tr>
+<td align="center" width="96"><img src="./icons/tech/googlegemini.svg" width="36" height="36" alt=""><br><sub>Gemini API</sub></td>
+<td align="center" width="96"><img src="./icons/tech/claude.svg" width="36" height="36" alt=""><br><sub>Claude API</sub></td>
+<td align="center" width="96"><img src="./icons/tech/line.svg" width="36" height="36" alt=""><br><sub>LINE Messaging API / LIFF</sub></td>
+<td align="center" width="96"><img src="./icons/tech/stripe.svg" width="36" height="36" alt=""><br><sub>Stripe</sub></td>
+<td align="center" width="96"><img src="./icons/tech/googleappsscript.svg" width="36" height="36" alt=""><br><sub>Google Workspace API</sub></td>
+</tr>
+<tr><th align="left" colspan="6">テスト</th></tr>
+<tr>
+<td align="center" width="96"><img src="./icons/tech/vitest.svg" width="36" height="36" alt=""><br><sub>Vitest</sub></td>
+<td align="center" width="96"><img src="./icons/tech/pytest.svg" width="36" height="36" alt=""><br><sub>pytest</sub></td>
+</tr>
+</table>
 
 ### 受賞
 
