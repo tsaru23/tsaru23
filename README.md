@@ -42,7 +42,16 @@ AIを組み込んだWebアプリやLINE Botを開発し、公開・運用まで�
 
 ---
 
-#### フィジカルAIハッカソン作品 ── 4人チーム・Best Tech賞／審査員賞
+#### インターン先の社内ポータル
+
+インターン生と内定者が日報と感謝のレターを共有できます。招待を通じて約60人が利用しています。
+
+- **技術**: Next.js, TypeScript, Cloudflare Workers, Google Sheets API, Google OAuth
+- **リンク**: 社内向けのため非公開
+
+---
+
+#### <img src="./icons/pick-r1.png" width="32" height="32" alt="" align="center"> Pick R1! ── フィジカルAIハッカソン作品・4人チーム・Best Tech賞／審査員賞
 
 物流倉庫のピッキング作業で、作業者の負担を減らし、箱の取り違えを防ぎます。人型ロボット（Unitree R1）が箱のQRコードを読み取り、運搬先の区画を判断して両腕で箱を持ち上げます。作業状況はダッシュボードで見られます。
 
@@ -52,7 +61,7 @@ AIを組み込んだWebアプリやLINE Botを開発し、公開・運用まで�
 
 ---
 
-#### ヘヤカルテ ── ハッカソン作品・3人チーム
+#### <img src="./icons/heyakarte.png" width="32" height="32" alt="" align="center"> ヘヤカルテ ── ハッカソン作品・3人チーム
 
 初めて一人暮らしをする学生の部屋探しを支援します。スーパーや病院までの道のり・災害や防犯のリスク・毎月の費用を1枚の「カルテ」に集約します。
 
@@ -68,15 +77,6 @@ AIを組み込んだWebアプリやLINE Botを開発し、公開・運用まで�
 - **技術**: Python, pytest
 - **リンク**: [GitHub](https://github.com/tsaru23/desk-buddy)
 
----
-
-#### インターン先の社内ポータル
-
-インターン生と内定者が日報と感謝のレターを共有できます。招待を通じて約60人が利用しています。
-
-- **技術**: Next.js, TypeScript, Cloudflare Workers, Google Sheets API, Google OAuth
-- **リンク**: 社内向けのため非公開
-
 ### その他の制作物
 
 | 名前 | 内容 | 技術 |
@@ -84,19 +84,19 @@ AIを組み込んだWebアプリやLINE Botを開発し、公開・運用まで�
 | <img src="./icons/takibi.png" width="20" height="20" alt="" align="center"> [takibi](https://github.com/tsaru23/takibi) | 作業中に流す焚き火と季節の環境音を楽しめるブラウザアプリ（[デモ](https://tsaru23.github.io/takibi/)） | JavaScript, three.js, Web Audio API, GitHub Pages |
 | [Gmail-Job-Hunting-Sorter](https://github.com/tsaru23/Gmail-Job-Hunting-Sorter) | 就活メールの締切をGeminiが読み取り、締切までの残り日数が分かるラベルを付けてカレンダーにも登録する。友人にも配布し、シートをコピーするだけで導入できる形に作り直した | Google Apps Script, Gemini API |
 | [blueprint-components](https://github.com/tsaru23/blueprint-components) | shadcn CLIで導入できるReactコンポーネント集 | React, TypeScript, Tailwind CSS |
-| [claude-code-skills](https://github.com/tsaru23/claude-code-skills) | Claude Code用の自作スキル集 | Python |
-| [From-Hacker-News-to-Discord-with-Gemini](https://github.com/tsaru23/From-Hacker-News-to-Discord-with-Gemini) | 技術ニュースをGeminiで要約・翻訳し、Discordに毎日配信する | Python, Gemini API |
+| <img src="./icons/claude-code-skills.svg" width="20" height="20" alt="" align="center"> [claude-code-skills](https://github.com/tsaru23/claude-code-skills) | Claude Code用の自作スキル集 | Python |
+| <img src="./icons/hn-news.svg" width="20" height="20" alt="" align="center"> [From-Hacker-News-to-Discord-with-Gemini](https://github.com/tsaru23/From-Hacker-News-to-Discord-with-Gemini) | 技術ニュースをGeminiで要約・翻訳し、Discordに毎日配信する | Python, Gemini API |
 | [Sync-from-Google-Classroom-to-Google-Drive](https://github.com/tsaru23/Sync-from-Google-Classroom-to-Google-Drive) | 講義資料を講義ごとのフォルダに自動保存し、未提出課題を期限前にメールで通知する | Google Apps Script |
 | [Gmail-Auto-Read](https://github.com/tsaru23/Gmail-Auto-Read) | 流し読みでよいメールを、設定した条件に基づいて自動で既読にする | Google Apps Script |
 | [ポートフォリオ](https://t-saru-23.pages.dev/) | three.jsで制作した3Dポートフォリオサイト | three.js, Cloudflare Pages, D1 |
 
 ### 使う技術
 
-- 言語: TypeScript, JavaScript, Python
-- フレームワーク・ライブラリ: Next.js, React, Hono, three.js, Leaflet, Web Audio API
-- 基盤: Cloudflare Workers / Pages / D1 / KV, Vercel, PostgreSQL, GitHub Pages
+- 言語: <img src="https://skillicons.dev/icons?i=ts,js,py" height="28" alt="" align="center"> TypeScript, JavaScript, Python
+- フレームワーク・ライブラリ: <img src="https://skillicons.dev/icons?i=nextjs,react,threejs" height="28" alt="" align="center"> Next.js, React, Hono, three.js, Leaflet, Web Audio API
+- 基盤: <img src="https://skillicons.dev/icons?i=cloudflare,workers,vercel,postgres" height="28" alt="" align="center"> Cloudflare Workers / Pages / D1 / KV, Vercel, PostgreSQL, GitHub Pages
 - 外部API・サービス: Gemini API, Claude API, LINE Messaging API, LIFF, Stripe, Google Workspace API
-- テスト: Vitest, pytest
+- テスト: <img src="https://skillicons.dev/icons?i=vitest" height="28" alt="" align="center"> Vitest, pytest
 
 ### 受賞
 
