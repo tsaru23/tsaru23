@@ -1,4 +1,5 @@
-## 猿渡 太智 ( Saruwatari Taichi )
+## 猿渡 太智
+## Saruwatari Taichi
 
 AIを組み込んだWebアプリやLINE Botを開発し、公開・運用まで取り組んでいます。
 
