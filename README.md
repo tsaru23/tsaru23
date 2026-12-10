@@ -4,7 +4,9 @@ AIを組み込んだWebアプリやLINE Botを開発し、公開・運用まで�
 
 ポートフォリオ: https://t-saru-23.pages.dev/
 
-### GitHubの活動
+---
+
+### 📊 GitHubの活動
 
 <p>
 <picture>
@@ -22,7 +24,9 @@ AIを組み込んだWebアプリやLINE Botを開発し、公開・運用まで�
   <img alt="連続コントリビューション" src="https://streak-stats.demolab.com?user=tsaru23&hide_border=true" height="165">
 </picture>
 
-### 主な制作物
+---
+
+### 🛠️ 主な制作物
 
 #### <img src="./icons/hanashi-ai.png" width="32" height="32" alt="" align="absmiddle"> Hanashi AI ── LINEグループ用AIアシスタント
 
@@ -77,20 +81,24 @@ AIを組み込んだWebアプリやLINE Botを開発し、公開・運用まで�
 - **技術**: Python, pytest
 - **リンク**: [GitHub](https://github.com/tsaru23/desk-buddy)
 
-### その他の制作物
+---
+
+### 🧩 その他の制作物
 
 | 名前 | 内容 | 技術 |
 |---|---|---|
 | <img src="./icons/takibi.png" width="20" height="20" alt="" align="absmiddle"> [takibi](https://github.com/tsaru23/takibi) | 作業中に流す焚き火と季節の環境音を楽しめるブラウザアプリ（[デモ](https://tsaru23.github.io/takibi/)） | JavaScript, three.js, Web Audio API, GitHub Pages |
-| [Gmail-Job-Hunting-Sorter](https://github.com/tsaru23/Gmail-Job-Hunting-Sorter) | 就活メールの締切をGeminiが読み取り、締切までの残り日数が分かるラベルを付けてカレンダーにも登録する。友人にも配布し、シートをコピーするだけで導入できる形に作り直した | Google Apps Script, Gemini API |
+| [Gmail-Job-Hunting-Sorter](https://github.com/tsaru23/Gmail-Job-Hunting-Sorter) | 就活メールの締切をGeminiが読み取り、締切までの残り日数が分かるラベルを付けてカレンダーにも登録する。友人にも配れるよう、シートをコピーするだけで導入できる形にした | Google Apps Script, Gemini API |
 | [blueprint-components](https://github.com/tsaru23/blueprint-components) | shadcn CLIで導入できるReactコンポーネント集 | React, TypeScript, Tailwind CSS |
 | <img src="./icons/claude-code-skills.svg" width="20" height="20" alt="" align="absmiddle"> [claude-code-skills](https://github.com/tsaru23/claude-code-skills) | Claude Code用の自作スキル集 | Python |
-| <img src="./icons/hn-news.svg" width="20" height="20" alt="" align="absmiddle"> [From-Hacker-News-to-Discord-with-Gemini](https://github.com/tsaru23/From-Hacker-News-to-Discord-with-Gemini) | 技術ニュースをGeminiで要約・翻訳し、Discordに毎日配信する | Python, Gemini API |
+| <img src="./icons/hn-news.svg" width="20" height="20" alt="" align="absmiddle"> [From-Hacker-News-to-Discord-with-Gemini](https://github.com/tsaru23/From-Hacker-News-to-Discord-with-Gemini) | 技術ニュースをGeminiで要約・翻訳し、Discordへ毎日配信 | Python, Gemini API |
 | [Sync-from-Google-Classroom-to-Google-Drive](https://github.com/tsaru23/Sync-from-Google-Classroom-to-Google-Drive) | 講義資料を講義ごとのフォルダに自動保存し、未提出課題を期限前にメールで通知する | Google Apps Script |
 | [Gmail-Auto-Read](https://github.com/tsaru23/Gmail-Auto-Read) | 流し読みでよいメールを、設定した条件に基づいて自動で既読にする | Google Apps Script |
 | [ポートフォリオ](https://t-saru-23.pages.dev/) | three.jsで制作した3Dポートフォリオサイト | three.js, Cloudflare Pages, D1 |
 
-### 使う技術
+---
+
+### 🧰 使う技術
 
 <table>
 <tr><th align="left" colspan="6">言語</th></tr>
@@ -132,6 +140,8 @@ AIを組み込んだWebアプリやLINE Botを開発し、公開・運用まで�
 </tr>
 </table>
 
-### 受賞
+---
+
+### 👑 受賞
 
 - ウイルテック フィジカルAIハッカソン（2026年11月）Best Tech賞・審査員賞
