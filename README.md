@@ -37,21 +37,21 @@ AIを組み込んだWebアプリやLINE Botを開発し、公開・運用まで�
 
 ---
 
-#### <img src="./icons/tsumiki.png" width="32" height="32" alt="" align="absmiddle"> Tsumiki ── 共有メモボード
-
-会議や調べもので、メモをまとめる担当者の負担を軽減します。参加者がメモを書くだけで、Geminiが共有ボードに内容を書き足します。ボードの各項目から元のメモを参照できます。
-
-- **技術**: TypeScript, Next.js 16 (App Router), Cloudflare Workers (OpenNext), D1, Gemini API, Tailwind CSS v4, Google OAuth
-- **リンク**: [サイト](https://tsumiki.t-saru-23.workers.dev/lp)（コードは非公開）
-
----
-
 #### インターン先の社内ポータル
 
 インターン生と内定者が日報と感謝のレターを共有できます。招待を通じて約60人が利用しています。
 
 - **技術**: Next.js, TypeScript, Cloudflare Workers, Google Sheets API, Google OAuth
 - **リンク**: 社内向けのため非公開
+
+---
+
+#### <img src="./icons/tsumiki.png" width="32" height="32" alt="" align="absmiddle"> Tsumiki ── 共有メモボード
+
+会議や調べもので、メモをまとめる担当者の負担を軽減します。参加者がメモを書くだけで、Geminiが共有ボードに内容を書き足します。ボードの各項目から元のメモを参照できます。
+
+- **技術**: TypeScript, Next.js 16 (App Router), Cloudflare Workers (OpenNext), D1, Gemini API, Tailwind CSS v4, Google OAuth
+- **リンク**: [サイト](https://tsumiki.t-saru-23.workers.dev/lp)（コードは非公開）
 
 ---
 
